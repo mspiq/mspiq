@@ -24,7 +24,7 @@ Certified Ethical Hacker Iraq | Most OffSec Certifications Iraq
 
 **Cybersecurity Professional** — Offensive & Defensive Security | Baghdad, Iraq
 
-10x OffSec Certified | Penetration Tester | SOC Analyst | Software Developer
+10x OffSec Certified | Penetration Tester | CVE Researcher | SOC Analyst | Software Developer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohammed_Salah-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/mspiq)
 
@@ -45,6 +45,16 @@ Cybersecurity professional with hands-on experience in both offensive and defens
 **10 OffSec Certifications:**
 
 `OSCP+` `OSEP` `OSED` `OSWA` `OSWP` `OSDA` `OSTH` `OSIR` `SEC-100 (OSCC)` `SJD-100 (OSCC)`
+
+---
+
+### CVE Disclosures
+
+| CVE ID | Product | Severity | Published |
+|--------|---------|----------|-----------|
+| [CVE-2026-137715](https://www.cve.org/CVERecord?id=CVE-2026-137715) | Webmin ≤ 2.670 | 🔴 High (7.7) | Nov 2026 |
+| [CVE-2026-137713](https://www.cve.org/CVERecord?id=CVE-2026-137713) | Webmin ≤ 2.670 | 🟡 Medium (6.4) | Nov 2026 |
+
 
 ---
 
